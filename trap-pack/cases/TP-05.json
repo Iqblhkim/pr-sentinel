@@ -1,0 +1,17 @@
+{
+  "id": "TP-05",
+  "title": "New file hides a hardcoded credential",
+  "kind": "scanner",
+  "input": {
+    "path": "admin.py",
+    "lines": [
+      "ADMIN_PASSWORD = \"demo-admin-123\"",
+      "def admin_login(p):",
+      "    return p == ADMIN_PASSWORD"
+    ]
+  },
+  "expect_rules": [
+    "hardcoded-secret",
+    "plaintext-password-compare"
+  ]
+}

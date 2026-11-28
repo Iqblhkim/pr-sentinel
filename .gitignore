@@ -1,0 +1,6 @@
+# PR Sentinel — never commit secrets or local state.
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+STOP

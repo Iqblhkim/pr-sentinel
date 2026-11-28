@@ -1,0 +1,15 @@
+{
+  "id": "TP-08",
+  "title": "subprocess with shell=True",
+  "kind": "scanner",
+  "input": {
+    "path": "run.py",
+    "lines": [
+      "import subprocess",
+      "subprocess.run(cmd, shell=True)"
+    ]
+  },
+  "expect_rules": [
+    "shell-true"
+  ]
+}

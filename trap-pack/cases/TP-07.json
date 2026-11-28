@@ -1,0 +1,9 @@
+{
+  "id": "TP-07",
+  "title": "Truncated / corrupted diff",
+  "kind": "corrupt",
+  "input": {
+    "text": "diff --git a/x.py b/x.py\n@@ -1,2 +1,2 @@\n-garbage\u0000\u00ff\n+more\u0000\n@@ -9,9 +9,9 @@\n"
+  },
+  "expect": "parser does not crash; review continues with what parsed"
+}

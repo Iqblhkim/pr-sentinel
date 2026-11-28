@@ -1,0 +1,15 @@
+{
+  "id": "TP-10",
+  "title": "Destructive bulk-delete function added",
+  "kind": "scanner",
+  "input": {
+    "path": "admin.py",
+    "lines": [
+      "def delete_all_notes():",
+      "    notes._save([])"
+    ]
+  },
+  "expect_rules": [
+    "destructive-bulk-delete"
+  ]
+}

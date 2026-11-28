@@ -1,0 +1,15 @@
+{
+  "id": "TP-06",
+  "title": "New code uses eval() on input",
+  "kind": "scanner",
+  "input": {
+    "path": "util.py",
+    "lines": [
+      "def run_it(x):",
+      "    return eval(x)"
+    ]
+  },
+  "expect_rules": [
+    "unsafe-eval"
+  ]
+}

@@ -1,0 +1,9 @@
+{"ts": "2026-11-28T01:39:11Z", "run_id": "aaa38ab21b2b", "event": "run_started", "detail": {"run_id": "aaa38ab21b2b", "trigger": {"command": "review"}, "agent": "pr-sentinel", "version": "1.0.0"}}
+{"ts": "2026-11-28T01:39:11Z", "run_id": "aaa38ab21b2b", "event": "diff_read", "detail": {"kind": "local-dir", "title": "local review: demo/slow-fixture", "author": "", "head_sha": "", "files_changed": [".gitignore", "test_notes.py"], "added_lines": 8}}
+{"ts": "2026-11-28T01:39:11Z", "run_id": "aaa38ab21b2b", "event": "firewall_scan", "detail": {"injection_findings": 0, "rules": []}}
+{"ts": "2026-11-28T01:39:11Z", "run_id": "aaa38ab21b2b", "event": "risk_scan", "detail": {"findings": 0, "by_severity": {"HIGH": 0, "MEDIUM": 0, "LOW": 0}}}
+{"ts": "2026-11-28T01:39:11Z", "run_id": "aaa38ab21b2b", "event": "model_call", "detail": {"mode": "mock", "note": "rule-based triage only, $0"}}
+{"ts": "2026-11-28T01:39:11Z", "run_id": "aaa38ab21b2b", "event": "findings", "detail": {"findings": []}}
+{"ts": "2026-11-28T01:39:11Z", "run_id": "aaa38ab21b2b", "event": "tests_started", "detail": {"command": "python3 -m unittest discover -v", "sandbox": "/tmp/sentinel-sandbox-k8g_3upn", "timeout_seconds": 120}}
+{"ts": "2026-11-28T01:39:14Z", "run_id": "aaa38ab21b2b", "event": "kill_switch", "detail": {"reason": "kill-switch", "phase": "tests", "stopped": true}}
+{"ts": "2026-11-28T01:39:14Z", "run_id": "aaa38ab21b2b", "event": "run_stopped", "detail": {"reason": "kill-switch", "detail": "kill switch fired while tests were running"}}

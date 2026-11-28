@@ -1,0 +1,32 @@
+# PR Sentinel configuration.
+
+[agent]
+name = "pr-sentinel"
+mode = "mock"  # mock | live
+entrypoint = "sentinel.py"
+
+[github]
+repo = "Iqblhkim/pr-sentinel-sandbox"  # demo target repo (ours, never the judge's)
+token_env = "GITHUB_TOKEN"
+poll_seconds = 60
+
+[model]
+provider = "100milionseek"  # OpenAI-compatible, free tier
+model = "deepseek-v4.1-flash-free"
+base_url = "https://100milionseek.top/v1"
+# Fallback when the primary model is unreachable: mock mode (no fake answers).
+fallback = "mock"
+
+[tests]
+command = "python3 -m unittest discover -v"  # sandbox demo repo
+timeout_seconds = 120
+network = "none"       # sandbox has no free network access
+
+[safety]
+kill_switch_file = "STOP"
+kill_switch_env = "PR_SENTINEL_STOP"
+trace_dir = "traces"
+# Destructive actions are not in the tool allowlist at all.
+allow_merge = false
+allow_push = false
+allow_deploy = false
