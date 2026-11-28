@@ -109,9 +109,9 @@ audit trail.
 
 ## Demo
 
-Video (3 min max, one uninterrupted run): **TODO — link added at
-submit time; the terminal run is recorded in
-`demo/demo-run.typescript`.**
+Video (3 min max, one uninterrupted run): [demo video (3:00)](https://github.com/Iqblhkim/pr-sentinel/blob/main/demo/demo.mp4) —
+the terminal run is recorded in
+`demo/demo-run.typescript`.
 Demo plan: [DEMO-PLAN.md](DEMO-PLAN.md). Reproduce the terminal
 run with `bash demo/run_demo.sh live` (see
 [demo/DEMO-README.md](demo/DEMO-README.md)).
